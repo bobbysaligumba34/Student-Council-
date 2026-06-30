@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Council</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#084298;
+    display:flex;
+    justify-content:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+}
+
+nav a:hover{
+    background:#0d6efd;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:white;
+}
+
+.hero h2{
+    font-size:40px;
+    color:#0d6efd;
+}
+
+.hero p{
+    margin:20px auto;
+    max-width:700px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0d6efd;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:50px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#084298;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Student Council</h1>
+    <p>Leading Students • Serving the Community • Inspiring Change</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#officers">Officers</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h2>Welcome to the Student Council</h2>
+    <p>
+        We represent the student body by promoting leadership,
+        organizing school activities, and creating a positive
+        learning environment for everyone.
+    </p>
+    <a href="#projects" class="btn">Our Activities</a>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <br>
+    <p>
+        The Student Council is committed to serving students through
+        leadership, teamwork, and meaningful programs. We organize
+        events, support student initiatives, and encourage active
+        participation in school life.
+    </p>
+</section>
+
+<section id="officers">
+    <h2>Student Council Officers</h2>
+    <br>
+    <div class="cards">
+        <div class="card">
+            <h3>President</h3>
+            <p>Leads the Student Council and represents all students.</p>
+        </div>
+
+        <div class="card">
+            <h3>Vice President</h3>
+            <p>Supports the President and oversees council projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Secretary</h3>
+            <p>Records meetings and manages official documents.</p>
+        </div>
+
+        <div class="card">
+            <h3>Treasurer</h3>
+            <p>Handles finances and budgeting for activities.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Our Projects</h2>
+    <br>
+    <div class="cards">
+        <div class="card">
+            <h3>School Clean-Up Drive</h3>
+            <p>Promoting environmental awareness through campus clean-up activities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Leadership Seminar</h3>
+            <p>Developing leadership skills among students.</p>
+        </div>
+
+        <div class="card">
+            <h3>Charity Outreach</h3>
+            <p>Helping local communities through donation and volunteer programs.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <br>
+    <p>Email: studentcouncil@school.edu</p>
+    <p>Facebook: Student Council Official</p>
+    <p>Office Hours: Monday – Friday | 8:00 AM – 5:00 PM</p>
+</section>
+
+<footer>
+    <p>© 2026 Student Council. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
